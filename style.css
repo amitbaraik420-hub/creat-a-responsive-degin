@@ -1,0 +1,192 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+nav{
+    width: 1250px;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 120px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+   
+}
+a{
+    text-decoration: none;
+}
+.div{
+    display: flex;
+    gap: 28px;
+ 
+}
+.div h3{
+  align-content: center;
+}
+.button1{
+    width: 87px;
+    height:40px;
+    border-radius: 8px;
+    background-color: greenyellow;
+    cursor: pointer;
+}
+.button2{
+    width: 95px;
+    height:40px;
+     border-radius: 15px;
+     background-color: black;
+     color: white;
+     cursor: pointer;
+}
+
+.button2:hover{
+    background-color: blueviolet;
+}
+
+main h1{
+    font-size: 80px;
+    
+}
+main{
+    width: 1250px;
+    height:400px;
+   display: flex;
+   justify-content: space-between;
+   margin: auto;
+}
+.office{
+    width: 400px;
+    height: 400px;
+    padding: 100px;
+    background-color: greenyellow;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.office:hover{
+    background-color: gold;
+}
+img{
+    border-radius: 15px;
+     background-size: 100%;
+}
+footer{
+    width:1250px;
+    overflow: scroll;
+    margin: auto;
+    display: flex;
+    gap: 15px;
+    padding: 20px 0px;
+}
+.picture{
+    width: 400px;
+    height: 300px;
+    background-image: url(amit/architect.png);
+    border-radius: 25px;
+    background-size: 100%;
+    color: rebeccapurple;
+    text-align: center;
+    box-shadow: 4px 2px 3px 1px;
+    
+}
+.picture1{
+    width: 400px;
+    height: 300px;
+    background-image: url(amit/team4.png);
+    border-radius: 25px;
+    background-size: 100%;
+    color: rgb(215, 14, 14);
+    text-align: center;
+    box-shadow: 1px 2px 2px 3px;
+}
+.picture2{
+    width: 400px;
+    height: 300px;
+    background-image: url(amit/team2.png);
+    border-radius: 25px;
+    background-size: 100%;
+    color: rgb(242, 105, 6);
+    text-align: center;
+    box-shadow: 4px 2px 3px 1px;
+}
+.picture3{
+    width: 400px;
+    height: 300px;
+    background-image: url(amit/team3.png);
+    border-radius: 25px;
+    background-size: 100%;
+    text-align: center;
+    box-shadow: 4px 2px 3px 1px;
+}
+
+.picture p{
+position: relative;
+top: 140px;
+}
+.picture1 p{
+position: relative;
+top: 140px;
+}
+.picture2 p{
+position: relative;
+top: 140px;
+}
+.picture3 p{
+position: relative;
+top: 140px;
+}
+
+
+@media screen and (max-width:570px){
+              
+    nav{
+        width: 100%;
+        padding: 50px;
+        margin: auto;
+        background-color: blanchedalmond;
+    }
+    ul{
+        font-size: small;
+        text-align: center;
+    }
+    .div h3{
+        margin: 0px 5px;
+    }
+    main{
+        width: 100%;
+        flex-direction: column;
+        background-color: antiquewhite;
+        height: 1000px;
+        align-items: center;
+    }
+    .office:hover{
+        background-color: blueviolet;
+    }
+    .button1:hover{
+        background-color: goldenrod;
+    }
+     .button1:hover{
+        background-color: sienna;
+     }
+
+    main h1{
+        text-align: center;
+    }
+    footer{
+        width: 100%;
+        flex-direction: column;
+        background-color: antiquewhite;
+       align-items: center;
+    }
+    .aa{
+         background-color: antiquewhite;
+         text-align: center;
+    }
+}
